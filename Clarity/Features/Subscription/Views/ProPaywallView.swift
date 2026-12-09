@@ -191,7 +191,7 @@ struct ProPaywallView: View {
 
             HStack(spacing: Spacing.sm) {
                 Link("Términos", destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
-                Link("Privacidad", destination: URL(string: "https://idanidev.com/clarity/privacidad")!)
+                Link("Privacidad", destination: URL(string: "https://dvni.dev/clarity/privacidad.html")!)
             }
             .scaledFont(size: 11)
         }
